@@ -1,0 +1,17 @@
+name: Feature Request
+description: Suggest a new editor feature, preset, or export option
+title: "feat: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would you like to see?
+      description: Describe the feature and what problem it solves.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Additional context
+      description: Optional mockups, references, or examples.

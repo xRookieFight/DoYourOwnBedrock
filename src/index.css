@@ -1,0 +1,95 @@
+@font-face {
+  font-family: 'Monocraft';
+  src: url('https://cdn.jsdelivr.net/gh/IdreesInc/Monocraft@main/dist/Monocraft-ttf/Monocraft.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --bg-app: #0c0e12;
+  --bg-panel: #13171d;
+  --bg-surface: #1a2028;
+  --bg-elevated: #232b36;
+  --bg-input: #0f1318;
+  --border-subtle: #252d38;
+  --border-strong: #364152;
+  --text-primary: #eef1f6;
+  --text-secondary: #9ba6b8;
+  --text-muted: #657185;
+  --accent-emerald: #3c8527;
+  --accent-emerald-hover: #4b9f33;
+  --accent-emerald-light: #63c148;
+  --accent-emerald-dark: #224f15;
+  --accent-diamond: #4ec3dc;
+  --accent-gold: #e0b23b;
+  --accent-danger: #d94a4a;
+  --font-ui: 'Noto Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  --font-mc: 'Monocraft', 'Pixelify Sans', 'Silkscreen', monospace;
+  --font-mc-ten: 'Silkscreen', 'Pixelify Sans', sans-serif;
+  --font-noto: 'Noto Sans', sans-serif;
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: var(--bg-app);
+  color: var(--text-primary);
+  font-family: var(--font-ui);
+  font-size: 13px;
+  line-height: 1.4;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-diamond);
+  outline-offset: 1px;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2b3442;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3d495c;
+}
